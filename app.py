@@ -1,3 +1,3 @@
 from flask import Flask
 # health endpoint
-THRESHOLD = 0.6
+THRESHOLD = 0.65
